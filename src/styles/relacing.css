@@ -1,0 +1,25 @@
+.lacing { margin: 0; }
+.lacing-svg { display: block; width: 100%; height: auto; background: var(--bg); border: 1px solid var(--line); }
+.lacing-svg .rim { fill: none; stroke: var(--muted); stroke-width: 1.6; }
+.lacing-svg .flange { fill: none; stroke: var(--muted); stroke-width: 1.2; }
+.lacing-svg .flange-left { stroke-dasharray: 4 4; }
+.lacing-svg .rim-dot { fill: var(--muted); }
+.lacing-svg .rim-dot.valve { fill: var(--accent); }
+.lacing-svg .hub-dot { fill: var(--panel); stroke: var(--muted); stroke-width: 1; }
+.lacing-svg text { font: 600 8px var(--code); text-anchor: middle; dominant-baseline: central; }
+.lacing-svg .rim-label { fill: var(--muted); }
+.lacing-svg .rim-label.valve { fill: var(--accent); font-size: 9px; }
+.lacing-svg .hub-label { fill: var(--muted); font-size: 7px; opacity: .85; }
+.lacing-svg .spoke { stroke-width: 1.5; }
+.lacing-svg .spoke-installed { stroke: var(--fg); stroke-width: 2.2; }
+.lacing-svg .spoke-verified { stroke: var(--good); stroke-width: 2; }
+.lacing-svg .spoke-common { stroke: var(--accent); }
+.lacing-svg .spoke-pending { stroke: var(--warn); stroke-dasharray: 4 4; opacity: .75; }
+.lacing-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin-top: 10px; font-size: 12px; color: var(--muted); }
+.lacing-legend .swatch { display: inline-block; width: 18px; height: 3px; margin-right: 5px; vertical-align: middle; }
+.lacing-legend .swatch.installed { background: var(--fg); }
+.lacing-legend .swatch.verified { background: var(--good); }
+.lacing-legend .swatch.common { background: var(--accent); }
+.lacing-legend .swatch.pending { background: repeating-linear-gradient(90deg, var(--warn) 0 4px, transparent 4px 7px); }
+.marking-table { margin-top: 14px; }
+.pairing-actions { display: inline-flex; gap: 6px; flex-wrap: wrap; }
